@@ -31,7 +31,7 @@ namespace cafe
 		DrinkSize getSize() const;				// Размер ёмкости
 		bool isHot() const;						// Температура напитка
 
-		// Те же методы из базового класса MenuItem.h бля класса наследника с гарантией отсутствия переопределения
+		// Те же методы из базового класса MenuItem.h бля класса наследника с гарантией переопределения
 		double getPrice() const override;
 		std::string getCategory() const override;
 		std::string getDescription() const override;

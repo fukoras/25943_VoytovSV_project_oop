@@ -20,7 +20,7 @@ namespace cafe
 		}
 		if (garnishPrice_ < 0.0)
 		{
-			throw InvalidArgumentError("Garnish price must be more than 0")
+			throw InvalidArgumentError("Garnish price must be more than 0");
 		}
 	}
 

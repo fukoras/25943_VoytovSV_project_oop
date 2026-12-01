@@ -38,7 +38,7 @@ namespace cafe
 		return basePrice_;
 	}
 
-	int MenuItem::prepTimeMinutes_() const
+	int MenuItem::getPrepTimeMinutes() const
 	{
 		return prepTimeMinutes_;
 	}

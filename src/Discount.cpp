@@ -28,7 +28,7 @@ namespace cafe
 	}
 
 	FixedDiscount::FixedDiscount(std::string name, double amount, double minOrderSum) :
-		name_(std::move(name)), amount_(amount), minOrderSum_(minOrderSum_)
+		name_(std::move(name)), amount_(amount), minOrderSum_(minOrderSum)
 	{
 		if (name_.empty())
 			throw InvalidArgumentError("Discount name must not be empty");
@@ -57,7 +57,7 @@ namespace cafe
 		if (name_.empty())
 			throw InvalidArgumentError("Discount name must not be empty");
 		if (percent < 0.0 || percent > 100.0)
-			throw InvalidArgumentError("Combo discount percent must be in interval from 0.0 to 100.0")
+			throw InvalidArgumentError("Combo discount percent must be in interval from 0.0 to 100.0");
 	}
 
 	double ComboDiscount::calculate(const Order& order) const
@@ -65,7 +65,7 @@ namespace cafe
 		bool hasDish = false;
 		bool hasDrink = false;
 
-		for (const OrderItem& line : order.getItems())
+		for (const OrderLine& line : order.getItems())
 		{
 			std::string category = line.item->getCategory();
 			if (category == "Dish")

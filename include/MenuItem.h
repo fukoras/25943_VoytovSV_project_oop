@@ -21,10 +21,10 @@ namespace cafe
 		int getId() const;						// Id
 		const std::string& getName() const;		// Наименование блюда
 		double getBasePrice() const;			// Базовая цена 
-		int getPrerTimeMinutes() const;			// Время готовки блюда в минутах
+		int getPrepTimeMinutes() const;			// Время готовки блюда в минутах
 
 		// Сеттер
-		void setBasePrice(double newPrice)		// Сеттер для установки новой цены на блюдо
+		void setBasePrice(double newPrice);		// Сеттер для установки новой цены на блюдо
 
 		// Для наследников виртуальные поля
 		virtual double getPrice() const = 0;

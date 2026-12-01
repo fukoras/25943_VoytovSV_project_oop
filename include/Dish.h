@@ -23,7 +23,7 @@ namespace cafe
 		int getWeightGrams() const;					// Вес продукта
 		bool isVegetarian() const;					// Вегетарианский или нет
 		bool hasExtraGarnish() const;				// Есть ли дополнительная порция гарнира
-		double garnishPrice() const;				// Цена дополнительной порции гарнира
+		double getGarnishPrice() const;				// Цена дополнительной порции гарнира
 
 		// Сеттеры
 		void setExtraGarnish(bool enabled);			// Изменение статуса дополнительной порции гарнира

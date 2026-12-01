@@ -54,7 +54,7 @@ namespace cafe
 	std::string Drink::getDescription() const
 	{
 		std::ostringstream os;
-		os << name_ << " (" << sizeToString(size_) << ", " << capacityMl_ << " ml, ",
+		os << name_ << " (" << sizeToString(size_) << ", " << capacityMl_ << " ml, "
 			<< (isHot_ ? "hot" : "frost") << ")";
 		return os.str();
 	}
